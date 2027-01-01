@@ -9,9 +9,13 @@ Hosted on **GitHub Pages** from this repo. Domain registered at **Squarespace**.
 
 | Path | Purpose |
 |---|---|
-| `/` | Umbrella portal — deliberately vague, doors into each venture |
+| `/` | Umbrella portal — the three games with store links, and a door to Resale |
 | `/resale/` | Resale & Buyouts venture page (bulk trading cards, estate/collection buyouts) |
 | `/space-traders/` | Space Traders game page |
+| `/fatal-ascent/` | Fatal Ascent game page (a comment marks where the App Store button goes) |
+| `/blocknocker/` | Blocknocker game page |
+| `/block-busters/privacy/` | Blocknocker privacy policy. The Google Play listing links here, so keep this address |
+| `/app-ads.txt` | Checked by AdMob. Do not change or remove |
 | `/beta/` | Closed beta signup (Sign in with Google) |
 
 **TODO**: the "Browse our current lots" button on `/resale/` needs the local auction

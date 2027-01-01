@@ -298,8 +298,45 @@ footer {
 @media (max-width: 640px) {
   .nav-links { gap: 16px; }
   .nav-links a:not(.cta) { display: none; }
+  .nav-links a.cta { white-space: nowrap; padding: 8px 12px; font-size: 0.84rem; }
+  .nav { padding: 14px 16px; }
+  .brand { font-size: 0.84rem; gap: 8px; white-space: nowrap; }
+  .brand .venture { display: none; }
   .hero { padding: 64px 0 48px; }
   .banner { padding: 32px 26px; }
   .banner .art { display: none; }
   .detail { gap: 16px; }
 }
+
+/* ---------- games ---------- */
+body.venture-fatal { --accent: #ffd61f; --accent-hover: #ffe25c; --accent-ink: #0e1416; --warm: #ff8a4c; }
+body.venture-blocknocker { --accent: #5cc8ff; --accent-hover: #86d8ff; --accent-ink: #06202e; --warm: #ffc24a; }
+
+.games {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+  gap: 22px; margin-top: 22px; width: 100%; max-width: 1080px;
+}
+.game {
+  --accent: var(--door-glow); --accent-hover: var(--door-glow);
+  display: flex; flex-direction: column; text-align: left; overflow: hidden;
+  background: rgba(19, 37, 58, 0.7); border: 1px solid var(--line); border-radius: var(--radius);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.game:hover { border-color: var(--door-glow); box-shadow: 0 18px 44px -18px var(--door-glow); }
+.game .cover { display: block; width: 100%; height: auto; aspect-ratio: 1024 / 500; object-fit: cover; }
+.game-body { flex: 1; display: flex; flex-direction: column; padding: 22px 24px 26px; }
+.game-title { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.game-title img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+.game-title h2 { font-size: 1.25rem; line-height: 1.2; }
+.game-title h2 a { color: var(--ink); }
+.game-title span { color: var(--ink-dim); font-size: 0.85rem; }
+.game-body p { color: var(--ink-dim); font-size: 0.94rem; margin-bottom: 20px; }
+.game-links { margin-top: auto; display: flex; flex-direction: column; gap: 12px; text-align: center; }
+.game .btn.primary { color: #0a1420; }
+.game .more { font-size: 0.92rem; font-weight: 600; padding: 4px 0; }
+.games + .hint { margin-top: 48px; }
+
+.hero .hero-icon { display: block; width: 88px; height: 88px; border-radius: 20px; margin-bottom: 22px; }
+.hero-art { display: block; width: 100%; height: auto; margin-top: 48px; border-radius: var(--radius); border: 1px solid var(--line); }
+.banner .art img { width: 180px; height: 180px; border-radius: 40px; }
+.shots.tall { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
